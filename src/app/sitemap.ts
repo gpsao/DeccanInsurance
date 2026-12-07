@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/terms-of-use",
     "/cookie-policy",
     "/disclaimer",
+    "/site-directory",
   ];
 
   const now = new Date();

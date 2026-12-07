@@ -182,6 +182,9 @@ export function Footer() {
             © {new Date().getFullYear()} {COMPANY_CONFIG.legalName} All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-4">
+            <Link href="/site-directory" className="hover:text-white">
+              Site Directory (All Links)
+            </Link>
             <a
               href={COMPANY_CONFIG.bimaBharosa.portalUrl}
               target="_blank"
