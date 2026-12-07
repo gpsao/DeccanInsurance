@@ -2,8 +2,9 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowUpRight, MapPin, Phone, Shield } from "lucide-react";
+import { ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { COMPANY_CONFIG } from "@/config/company";
+import { BrandMark } from "@/components/ui/BrandMark";
 
 export function Footer() {
   const openCookieSettings = () => {
@@ -29,9 +30,7 @@ export function Footer() {
         {/* Brand Column */}
         <div className="lg:col-span-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#132E53] text-white ring-1 ring-[#B91C1C]/60">
-              <Shield className="h-5 w-5 text-[#FCA5A5]" aria-hidden="true" />
-            </div>
+            <BrandMark className="h-11 w-11 shrink-0 drop-shadow-sm" />
             <div>
               <div className="font-display text-lg font-bold text-white">
                 {COMPANY_CONFIG.shortName}

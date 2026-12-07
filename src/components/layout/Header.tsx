@@ -15,6 +15,7 @@ import {
   X,
 } from "lucide-react";
 import { COMPANY_CONFIG } from "@/config/company";
+import { BrandMark } from "@/components/ui/BrandMark";
 
 const SOLUTIONS_MENU = [
   {
@@ -126,20 +127,7 @@ export function Header() {
       <div className="border-b border-[#E2E8F0] bg-white/95 backdrop-blur-md">
         <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <Link href="/" className="group flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0B1F3A] text-white shadow-sm transition-transform group-hover:scale-[1.03]">
-              <svg viewBox="0 0 36 36" className="h-6 w-6" fill="none" aria-hidden="true">
-                <path
-                  d="M18 3L5 8.5V17.5C5 25.4 10.55 31.6 18 33.5C25.45 31.6 31 25.4 31 17.5V8.5L18 3Z"
-                  stroke="#B91C1C"
-                  strokeWidth="2.2"
-                />
-                <path
-                  d="M13 13H18.5C21.5 13 23.5 15 23.5 18C23.5 21 21.5 23 18.5 23H13V13Z"
-                  stroke="#FFFFFF"
-                  strokeWidth="2"
-                />
-              </svg>
-            </div>
+            <BrandMark className="h-11 w-11 shrink-0 drop-shadow-xs transition-transform group-hover:scale-[1.03]" />
             <div className="flex flex-col">
               <span className="font-display text-lg font-bold tracking-tight text-[#0B1F3A]">
                 Deccan Insurance
